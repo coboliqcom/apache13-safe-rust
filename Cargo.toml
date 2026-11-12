@@ -1,0 +1,24 @@
+[package]
+name = "apache13-safe-rust"
+version = "1.3.42-reborn"
+edition = "2021"
+authors = ["CobolIQ Open Engine <community@coboliq.com>", "Apache Software Foundation (original C implementation)"]
+description = "Legendary Apache 1.3 HTTP Server reconstructed in 100% Safe Rust (#![forbid(unsafe_code)]). Powered by DecodeIQ CodeTruth Engine."
+license = "Apache-2.0"
+repository = "https://github.com/coboliq/apache13-safe-rust"
+homepage = "https://coboliq.com"
+
+[[bin]]
+name = "httpd"
+path = "src/main.rs"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+hyper = { version = "1", features = ["full"] }
+hyper-util = { version = "0.1", features = ["full"] }
+http-body-util = "0.1"
+bytes = "1.9"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+chrono = "0.4"
+

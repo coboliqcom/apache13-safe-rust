@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>It Works! — Apache 1.3 Safe-Rust Edition</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #0f172a;
+            color: #f8fafc;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .card {
+            background-color: #1e293b;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+            max-width: 600px;
+            text-align: center;
+            border: 1px solid #334155;
+        }
+        h1 { color: #38bdf8; margin-top: 0; }
+        .badge {
+            display: inline-block;
+            background: #0284c7;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 9999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+        p { color: #94a3b8; line-height: 1.6; }
+        .footer {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #334155;
+            font-size: 0.85rem;
+            color: #64748b;
+        }
+        a { color: #38bdf8; text-decoration: none; font-weight: bold; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <span class="badge">#![forbid(unsafe_code)]</span>
+        <h1>It works!</h1>
+        <p>The legendary <strong>Apache 1.3 HTTP Server</strong> is running on this system, completely reconstructed in <strong>100% Safe Rust</strong>.</p>
+        <p>Zero buffer overflows, single-file <code>httpd.conf</code>, ultra-low memory footprint, and high-velocity async I/O.</p>
+        <div class="footer">
+            Automated Deterministic Transpilation courtesy of <br>
+            <a href="https://coboliq.com" target="_blank">CobolIQ.com CodeTruth Engine</a>
+        </div>
+    </div>
+</body>
+</html>
+
